@@ -4,7 +4,8 @@
   "description": "840+ named looks for image, video and music prompts. Describe a scene and it deals a matched look and writes paste-ready prompts. Read-only, no account.",
   "mcpServers": {
     "directors-lookbook": {
-      "httpUrl": "https://lookbook-mcp.riverroadlabs.workers.dev/mcp"
+      "type": "http",
+      "url": "https://lookbook-mcp.riverroadlabs.workers.dev/mcp"
     }
   },
   "contextFileName": "GEMINI.md"
