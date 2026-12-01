@@ -1,0 +1,16 @@
+{
+  "name": "riverroadlabs",
+  "description": "Plugins from River Road Labs",
+  "owner": {
+    "name": "River Road Labs",
+    "email": "hello@riverroadlabs.app",
+    "url": "https://riverroadlabs.app"
+  },
+  "plugins": [
+    {
+      "name": "directors-lookbook",
+      "source": "./plugins/directors-lookbook",
+      "description": "840+ named looks for image, video and music prompts: deal a matched look for a scene and get paste-ready prompts."
+    }
+  ]
+}

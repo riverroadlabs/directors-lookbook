@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "directors-lookbook": {
+      "type": "http",
+      "url": "https://lookbook-mcp.riverroadlabs.workers.dev/mcp"
+    }
+  }
+}

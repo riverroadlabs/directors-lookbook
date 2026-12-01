@@ -1,0 +1,30 @@
+{
+  "name": "directors-lookbook",
+  "displayName": "Director's Lookbook",
+  "version": "1.0.0",
+  "description": "840+ named looks for image, video and music prompts. Describe a scene and it deals a matched look (film stock, camera, lens, light, palette, typeface, music style) and writes paste-ready prompts. Read-only, no account.",
+  "author": {
+    "name": "River Road Labs",
+    "email": "hello@riverroadlabs.app",
+    "url": "https://riverroadlabs.app"
+  },
+  "homepage": "https://directorslookbook.app/mcp/",
+  "repository": "https://github.com/riverroadlabs/directors-lookbook",
+  "keywords": [
+    "prompts",
+    "image prompt",
+    "video prompt",
+    "music style",
+    "cinematography",
+    "film look",
+    "color palette",
+    "lighting",
+    "typography",
+    "art direction"
+  ],
+  "documentationUrl": "https://directorslookbook.app/mcp/",
+  "supportUrl": "https://directorslookbook.app/mcp/",
+  "privacyPolicyUrl": "https://directorslookbook.app/privacy/",
+  "termsOfServiceUrl": "https://directorslookbook.app/terms/",
+  "license": "MIT"
+}
